@@ -1,0 +1,445 @@
+.awards {
+  padding: 300rem 0;
+
+  @media (max-width: 1100px) {
+    padding: 70px 0;
+  }
+
+  @media (max-width: 768px) {
+    padding: 70px 0 100px;
+  }
+
+  &__title {
+    display: flex;
+    justify-content: space-between;
+
+    h2 {
+      .letter {
+        font-size: 163rem;
+        line-height: 74%;
+        letter-spacing: -13rem;
+        text-transform: uppercase;
+
+        @media (max-width: 1100px) {
+          font-size: 50px;
+          letter-spacing: -3px;
+        }
+      }
+    }
+
+    &-span {
+      span {
+        font-family: Sofia Sans Condensed;
+        font-weight: 700;
+        font-size: 36rem;
+        line-height: 99%;
+        letter-spacing: -2rem;
+        text-transform: uppercase;
+
+        @media (max-width: 1100px) {
+          font-size: 14px;
+          letter-spacing: -1px;
+        }
+      }
+    }
+  }
+
+  &__text {
+    display: flex;
+    margin-top: 65rem;
+    justify-content: flex-end;
+
+    @media (max-width: 1100px) {
+      margin-top: 30px;
+      justify-content: flex-start;
+    }
+
+    @media (max-width: 620px) {
+      flex-direction: column;
+    }
+
+    p {
+      font-family: "Spline Sans Mono";
+      font-weight: 300;
+      font-size: 26rem;
+      line-height: 1.1;
+      text-transform: uppercase;
+
+      @media (max-width: 1100px) {
+        font-size: 14px;
+      }
+
+      &:first-child {
+        margin-right: 295rem;
+        transform: translateY(-100rem);
+
+        @media (max-width: 1100px) {
+          margin-right: 0;
+          transform: translateY(0);
+          margin-right: 135px;
+        }
+
+        @media (max-width: 620px) {
+          margin-right: 0;
+        }
+      }
+
+      &:last-child {
+        @media (max-width: 620px) {
+          margin-top: 60px;
+          margin-left: auto;
+        }
+      }
+
+      span {
+        font-family: "Sofia Sans Condensed";
+        font-weight: bold;
+        font-size: 26rem;
+
+        @media (max-width: 1100px) {
+          font-size: 14px;
+        }
+
+        @media (max-width: 620px) {
+          font-size: 15px;
+        }
+      }
+    }
+  }
+
+  /* ===========================
+     ✅ SINGLE PREVIEW ZONE (FIXED)
+     =========================== */
+
+  /* ВАЖНО: scopeRef оборачивает preview + blocks.
+     Чтобы absolute превью позиционировалось относительно этого блока, даём ему контекст. */
+  > .container > div[ref] {
+    position: relative;
+  }
+
+  /* Превью вне потока на десктопе */
+  .awards-preview {
+    position: absolute; /* ✅ вне потока */
+    top: 30rem;
+    right: -60rem;
+    width: 600rem;
+    z-index: 2;
+    pointer-events: none;
+
+    @media (max-width: 1100px) {
+      top: 0;
+      right: 0;
+      width: 300px;
+    }
+
+    @media (max-width: 768px) {
+      width: 250px;
+    }
+
+    @media (max-width: 700px) {
+      width: 200px;
+    }
+
+    /* Mobile: превью становится отдельной горизонталкой в потоке */
+    @media (max-width: 620px) {
+      position: relative;
+      top: auto;
+      right: auto;
+      width: 100%;
+      height: 120px;
+      margin-top: 20px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      pointer-events: auto;
+    }
+
+    &__wrap {
+      /* ✅ СЦЕНА для слоёв (НЕ absolute!) */
+      position: relative;
+      width: 100%;
+      // min-height: 410rem; /* ✅ фиксируем высоту чтобы ничего не прыгало */
+
+      // @media (max-width: 1100px) {
+      //   min-height: 260px;
+      // }
+
+      // @media (max-width: 768px) {
+      //   min-height: 230px;
+      // }
+
+      @media (max-width: 620px) {
+        min-height: 0;
+        position: absolute;
+        width: max-content; /* чтобы горизонталка работала */
+      }
+    }
+
+    /* Каждый набор картинок = слой (desktop/tablet) */
+    .awards-block__img-wrap {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10rem;
+      width: 100%;
+      margin-left: 0;
+      pointer-events: none;
+
+      @media (max-width: 1100px) {
+        gap: 5px;
+      }
+
+      /* Mobile: в поток и в линию */
+      @media (max-width: 620px) {
+        // position: static;
+        inset: auto;
+        width: max-content;
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 10px;
+        pointer-events: auto;
+      }
+    }
+
+    .awards-block__img-picture {
+      width: 150rem;
+      height: 200rem;
+      overflow: hidden;
+
+      @media (max-width: 768px) {
+        width: 80px;
+        height: 110px;
+      }
+
+      @media (max-width: 620px) {
+        min-width: 85px;
+        height: 115px;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+  }
+
+  .awards__blocks {
+    margin-top: 60rem;
+
+    @media (max-width: 1100px) {
+      margin-top: 70px;
+    }
+
+    @media (max-width: 620px) {
+      display: flex;
+      overflow-x: auto; /* отдельный скролл текста */
+      height: auto;
+      align-items: flex-start;
+      width: 100%;
+      -webkit-overflow-scrolling: touch;
+      margin-top: 20px;
+    }
+
+    .link-line {
+      position: unset !important;
+
+      &::before,
+      &::after {
+        background-color: #101010;
+
+        @media (max-width: 620px) {
+          display: none;
+        }
+      }
+    }
+
+    .awards-block {
+      display: flex;
+      justify-content: center;
+      width: max-content;
+      margin: 0 auto;
+      transform: translateX(25rem);
+      padding: 40rem 0 10rem;
+
+      @media (max-width: 1100px) {
+        transform: translateX(0);
+        padding: 10px 0;
+        width: 300px;
+        margin: 0;
+      }
+
+      @media (max-width: 768px) {
+        margin: 0;
+      }
+
+      @media (max-width: 620px) {
+        margin-right: 30px;
+
+        &:last-child {
+          margin-right: 0;
+        }
+      }
+
+      &__title {
+        display: flex;
+        align-items: center;
+        width: 550rem;
+
+        @media (max-width: 1100px) {
+          width: 100%;
+        }
+
+        @media (max-width: 768px) {
+          width: 400px;
+        }
+
+        @media (max-width: 620px) {
+          width: max-content;
+        }
+
+        img {
+          width: 40rem;
+          height: 40rem;
+          margin-right: 30rem;
+
+          @media (max-width: 1100px) {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+          }
+
+          @media (max-width: 620px) {
+            display: none;
+          }
+        }
+
+        h3 {
+          font-family: "Sofia Sans Condensed";
+          font-weight: 700;
+          font-size: 36rem;
+          line-height: 1;
+          text-transform: uppercase;
+          position: relative;
+
+          @media (max-width: 1100px) {
+            font-size: 20px;
+          }
+
+          /* mobile underline only for active */
+          @media (max-width: 620px) {
+            border-bottom: 1px solid transparent;
+            padding-bottom: 0;
+          }
+
+          span {
+            position: absolute;
+            top: 0;
+            right: -35rem;
+
+            @media (max-width: 1100px) {
+              font-size: 12px;
+              right: -20px;
+            }
+
+            @media (max-width: 620px) {
+              display: none;
+            }
+          }
+        }
+
+        svg {
+          margin-left: auto;
+
+          @media (max-width: 620px) {
+            display: none;
+          }
+        }
+      }
+
+      /* ✅ ВАЖНО: внутри строки картинок не должно быть вообще */
+      &__img {
+        display: none;
+      }
+
+      &.is-active {
+        .awards-block__title h3 {
+          @media (max-width: 620px) {
+            border-bottom-color: #101010;
+          }
+        }
+      }
+    }
+  }
+
+  .awards-article {
+    font-family: "Spline Sans Mono";
+    font-weight: 300;
+    font-size: 26rem;
+    text-transform: uppercase;
+    margin-top: 150rem;
+
+    @media (max-width: 1100px) {
+      font-size: 14px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 620px) {
+      display: flex;
+      justify-content: center;
+    }
+
+    a {
+      font-family: "Sofia Sans Condensed";
+      font-weight: 700;
+      width: max-content;
+      padding-bottom: 0;
+      font-size: 26rem;
+
+      @media (max-width: 1100px) {
+        font-size: 15px;
+      }
+
+      @media (max-width: 620px) {
+        margin-left: 10px;
+      }
+
+      &::before,
+      &::after {
+        background-color: #101010;
+      }
+    }
+  }
+}
+
+.awards-wrap {
+  position: relative;
+}
+
+@media (max-width: 620px) {
+  .awards-wrap {
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+  }
+
+  .awards-wrap .awards__blocks {
+    order: 1; // текст/список сверху
+  }
+
+  .awards-wrap .awards-preview {
+    order: 2; // картинки под текстом
+  }
+}
+
+@media (max-width: 620px) {
+  .awards-preview {
+    overflow-x: hidden; // по умолчанию скрыт
+    overflow-y: hidden;
+    touch-action: pan-x;
+  }
+
+  .awards-preview.is-scrollable {
+    overflow-x: auto; // включаем только когда надо
+  }
+}
