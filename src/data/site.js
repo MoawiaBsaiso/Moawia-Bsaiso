@@ -4,7 +4,7 @@ export const profile = {
   initials: 'MB',
   role: 'Software Engineer',
   roleFull:
-    'Software Engineer | React, Next.js & TypeScript Developer | AI Driven Development | AI-Augmented Full-Stack',
+    'Software Engineer | React, Next.js & TypeScript Developer | Full-Stack Web Applications | AI-Assisted Development',
   tagline:
     'Building clean, maintainable web applications and practical AI-assisted workflows.',
   location: 'Gaza, Palestine',
@@ -39,13 +39,13 @@ export const hero = {
   basedIn: 'palestine',
   basedInLabel: 'based in gaza, palestine',
   description: [
-    'Building clean, maintainable web applications and practical AI-assisted workflows.',
+    'I build clean, maintainable web applications and use AI as a tool inside a disciplined workflow.',
     'Plan. Build. Review.',
   ],
   recentWork: {
     label: 'recent work',
-    title: 'lathe ai',
-    to: '/projects/lathe-ai',
+    title: 'Vertex',
+    to: 'https://vertex-learning-platform-sigma.vercel.app/',
   },
   collab: {
     label: 'available for collaboration',
