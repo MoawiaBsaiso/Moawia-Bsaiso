@@ -34,7 +34,7 @@ export const hero = {
   roles: [
     '/ React, Next.js & TypeScript',
     '/ AI-Driven Development',
-    '/ AI-Augmented Full-Stack',
+    '/ Full-Stack Web Applications',
   ],
   basedIn: 'palestine',
   basedInLabel: 'based in gaza, palestine',
@@ -106,15 +106,13 @@ export const about = {
     text: 'I use AI coding assistants as a thinking partner, not a replacement for engineering judgment. Structured planning, small reviewable steps, and human code review keep every project reliable and easy to evolve.',
   },
   contact: {
-    label: 'lets contact',
+    label: 'let\'s contact',
     lines: [
-      'Practical experience across freelance',
-      'web development, university applied',
-      'training, technical instruction, and',
-      'full-stack and interactive web',
-      'projects.',
+      'Open to remote roles and freelance projects.',
+      'If you are hiring or have a project in mind,',
+      'I would like to hear about it.',
     ],
-    text: 'Practical experience across freelance web development, university applied training, technical instruction, and full-stack and interactive web projects.',
+    text: 'Open to remote roles and freelance projects. If you are hiring or have a project in mind, I would like to hear about it.',
   },
 };
 
