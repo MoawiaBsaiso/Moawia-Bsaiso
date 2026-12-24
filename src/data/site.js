@@ -193,20 +193,20 @@ export const projects = [
   {
     slug: 'vertex',
     title: 'Vertex',
-    tagline: 'LMS & design system platform',
+    tagline: 'Video learning platform with natural-language search',
     theme: 'project-vertex',
     meta: {
-      challenge: 'LMS & design system platform',
+      challenge: 'FINDING THE EXACT MOMENT INSIDE A LESSON VIDEO',
       service: 'Full-stack web application',
-      industry: 'Education & design systems',
-      stack: 'Next.js · TypeScript · Tailwind CSS v4 · Sanity CMS',
+      industry: 'EDUCATION & AI SEARCH',
+      stack: 'NEXT.JS · TYPESCRIPT · TAILWIND CSS V4 · SANITY CMS · GEMINI',
     },
     overview:
-      'Vertex is a learning management system and design-system platform built with Next.js, TypeScript, Tailwind CSS v4, and Sanity CMS.',
+      'VERTEX IS AN INTELLIGENT LEARNING PLATFORM. ASK IN PLAIN ENGLISH AND IT RETURNS THE EXACT LESSON — AND THE EXACT MOMENT INSIDE THE VIDEO — WHERE YOUR ANSWER LIVES, ACROSS 10 COURSES AND 34 LESSONS.',
     solution:
-      'The platform pairs a reusable component system with CMS-driven content so courses, modules, and interface patterns stay consistent and straightforward to maintain.',
-    websiteLink: null,
-    websiteText: 'visit website',
+      'AN AI SEARCH LAYER WHERE GEMINI PLANS THE SEARCH OVER COURSES, TRANSCRIPTS AND CHAPTERS IN SANITY, THEN RETURNS THE EXACT LESSON AND TIMESTAMP — GROUNDED IN REAL CONTENT, NEVER INVENTED.',
+    websiteLink: 'https://vertex-learning-platform-sigma.vercel.app/',
+    websiteText: 'visit live site',
     case: {
       topTitle: 'learning dashboard',
       middleTitle: 'course builder',
